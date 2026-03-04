@@ -1,0 +1,48 @@
+# creating a list
+
+friend=["jack", "james", "jimmy", "john", "joseph", "joseph"]
+print(f"\nlist = {friend}\n")
+
+# total items in a list
+
+len(friend)
+print(f"total number of items in the list = {len(friend)}")
+
+# how many times item "joseph" appears in list
+print(friend.count("joseph"))
+
+relatives_list = ["adam", "abby", "abagnale"]
+
+friend.append(relatives_list)
+print(friend)
+
+list3 = ["cody", "cole", "cammy", "cory"]
+
+list3.extend(relatives_list)
+print(list3)
+
+# delete item by its name
+list3.remove("cammy")
+print(list3)
+
+# deleting item by its index number
+list3.pop(2)
+print(list3)
+
+# iterating list items
+total_items=len(friend)
+print(f"Total items in friend list = {total_items}\n")
+
+for i in range (len(friend)):
+    print(f"name(or item) at index {i} = {friend[i]}")
+# get the index number of specific item
+
+i=friend.index("joseph")
+print(f"\nindex number of joseph = {i}\n")
+i=friend.index("john")
+print(f"index number of john = {i}\n")
+
+# reversing list items in order
+print(f"original friend list={friend}")
+r=friend[::-1]
+print(f"friend list after reversing items={r}")
